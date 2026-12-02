@@ -5910,6 +5910,32 @@
     ]
   },
   {
+    "@id": "http://aegis.gastown.local/ontology/authorAgent",
+    "http://www.w3.org/2002/07/owl#equivalentProperty": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#authorAgent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#authorAgent"
+      }
+    ]
+  },
+  {
+    "@id": "http://aegis.gastown.local/ontology/authoredByAgent",
+    "http://www.w3.org/2002/07/owl#equivalentProperty": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent"
+      }
+    ]
+  },
+  {
     "@id": "http://aegis.gastown.local/ontology/authorityOver",
     "http://www.w3.org/2002/07/owl#equivalentProperty": [
       {
@@ -6548,6 +6574,19 @@
     "http://www.w3.org/2002/07/owl#sameAs": [
       {
         "@id": "https://w3id.org/intigraph/camayoc/core/ns#eventTypes"
+      }
+    ]
+  },
+  {
+    "@id": "http://aegis.gastown.local/ontology/evidence",
+    "http://www.w3.org/2002/07/owl#equivalentProperty": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#evidence"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#evidence"
       }
     ]
   },
@@ -8056,6 +8095,19 @@
     "http://www.w3.org/2002/07/owl#sameAs": [
       {
         "@id": "https://w3id.org/intigraph/camayoc/core/ns#rationale"
+      }
+    ]
+  },
+  {
+    "@id": "http://aegis.gastown.local/ontology/recordedAt",
+    "http://www.w3.org/2002/07/owl#equivalentProperty": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#recordedAt"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "https://w3id.org/intigraph/camayoc/core/ns#recordedAt"
       }
     ]
   },
@@ -11241,6 +11293,52 @@
     ]
   },
   {
+    "@id": "https://w3id.org/intigraph/camayoc/core/ns#authorAgent",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The declared author agent named by a review gate. This attribution is evidence, not authorization."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "author agent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The declared agent that authored a reviewed entity. Readers must still establish unambiguous identity and verifier trust."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "authored by agent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#Resource"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/intigraph/camayoc/core/ns#authorityOver",
     "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
       {
@@ -12197,6 +12295,29 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "eventTypes"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/intigraph/camayoc/core/ns#evidence",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The evidence reference recorded with a gate, such as a review comment URL. It does not establish trust by itself."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "evidence"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -14772,6 +14893,27 @@
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/intigraph/camayoc/core/ns#recordedAt",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      },
+      {
+        "@id": "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "camayoc agent-memory field; see shapes/agent-memory.shapes.ttl."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "recordedAt"
       }
     ]
   },
