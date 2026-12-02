@@ -71,3 +71,13 @@ The governance release splits approval validation from legacy compatibility;
 it does not establish a simple rename to LegacyGateDecisionShape, so this
 publication asserts no replacement link. Only this explicitly recorded missing
 source identity may remain as a deprecated publication; other omissions refuse.
+
+The signed-gate attribution source adds five property destinations, bringing the
+ledger to 1,316 identities. `aboutGitHubEntity` belongs to Camayoc delivery;
+`authorAgent`, `authoredByAgent`, `evidence`, and the existing `recordedAt`
+disposition belong to Camayoc core. Small, pinned ontology files provide the
+declarations without adopting GitHub or memory validation profiles. GateApproval
+retains its already published Quipu identity. All previous destinations remain
+unchanged, and each property carries its exact legacy identity and property
+equivalence bridge. Consumers must qualify their readers, shapes and native
+verification before switching writers; publication does not activate them.

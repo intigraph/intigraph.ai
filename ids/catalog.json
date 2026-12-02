@@ -10,20 +10,20 @@
   },
   {
     "path": "camayoc/core/ns",
-    "triples": 2740,
-    "terms": 372,
+    "triples": 2764,
+    "terms": 376,
     "sha256": {
-      ".ttl": "59d669bcbc774537e9749bd922d1168690d68e172ac5cb17387b819383be96a9",
-      ".jsonld": "bb6bb1f74ac1af012a781471a7e65670fb27f7175a6e60b98abae53b560c8c62"
+      ".ttl": "b36e7f14bd2d388eca8173fcae4688b168f73a26060c502e03b1ea3a2c41eb92",
+      ".jsonld": "d4a36a48af63202e2cacafd36ac992368242e839ece9cf15afc9ec6ad7c07b96"
     }
   },
   {
     "path": "camayoc/delivery/ns",
-    "triples": 385,
-    "terms": 24,
+    "triples": 391,
+    "terms": 25,
     "sha256": {
-      ".ttl": "4449f2f8fffc6c6742f615111337e352090ca5436ece5a0ce46258e5892e035e",
-      ".jsonld": "82f523a27af720689d5b3450a5542c410cc70d8fbafc7c2f465da20661040789"
+      ".ttl": "e271fa4b25e3c2b248c036e9cfa56cc5cb3edeab15e82de6a1eeae423d527d66",
+      ".jsonld": "bffda027efb571b28bb255bc73bece9e01093d308ea5f2cad646d451937a6b05"
     }
   },
   {

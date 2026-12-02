@@ -90,7 +90,7 @@ class PublicationTests(unittest.TestCase):
         ledger = json.loads((builder.ROOT/'data/ids/sources/camayoc/namespaces/intigraph/mapping.json').read_text())
         stage_two = json.loads((builder.ROOT/'data/ids/sources/camayoc/namespaces/intigraph/stage-two.json').read_text())
         spec = json.loads((builder.ROOT/'data/ids/ownership.json').read_text())
-        self.assertEqual(len(spec['terms']),1311)
+        self.assertEqual(len(spec['terms']),1316)
         outputs = builder.build()
         all_graphs = Graph()
         for name, raw in outputs.items():
@@ -139,6 +139,32 @@ class PublicationTests(unittest.TestCase):
             value['additions'][0]['owner']='camayoc/core/ns'
             p.write_text(json.dumps(value))
         self.changed(mutate)
+
+    def test_gate_attribution_matches_exact_pinned_source_dispositions(self):
+        data = builder.ROOT/'data/ids'
+        contract = json.loads((data/'sources/camayoc/namespaces/intigraph/gate-attribution.json').read_text())
+        ownership = json.loads((data/'ownership.json').read_text())
+        pairs = {row['old']: row for row in ownership['terms']}
+        outputs = builder.build()
+        for row in contract['pairs'] + contract['existing_shared']:
+            self.assertEqual(pairs[row['old']]['new'], row['new'])
+            owner = pairs[row['old']]['owner']
+            graph = Graph().parse(data=outputs[owner+'.ttl'], format='turtle')
+            old, new = URIRef(row['old']), URIRef(row['new'])
+            self.assertIn((old,builder.OWL_PROPERTY,new),graph)
+            self.assertIn((new,builder.rdflib.RDF.type,builder.rdflib.RDF.Property),graph)
+            self.assertFalse(list(graph.objects(new,builder.rdflib.RDFS.domain)))
+
+    def test_gate_attribution_source_and_shared_mapping_tampering_refuse(self):
+        def corrupt(d):
+            path = d/'sources/camayoc/ontology/gate-attribution.ttl'
+            path.write_bytes(path.read_bytes()+b'\n# unreviewed change\n')
+        self.changed(corrupt)
+        def reassign(ledger):
+            row = next(r for r in ledger['terms'] if r['old'].endswith('/recordedAt'))
+            row['new'] = 'https://w3id.org/intigraph/camayoc/delivery/ns#recordedAt'
+            row['owner'] = 'camayoc/delivery/ns'
+        self.ledger_change(reassign)
 
     def test_omitted_addition_and_invented_replacement_refuse(self):
         def mutate(d):

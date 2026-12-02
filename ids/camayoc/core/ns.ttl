@@ -199,6 +199,10 @@
 <http://aegis.gastown.local/ontology/attestsBundle> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#attestsBundle> .
 <http://aegis.gastown.local/ontology/attributedTo> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#attributedTo> .
 <http://aegis.gastown.local/ontology/attributedTo> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#attributedTo> .
+<http://aegis.gastown.local/ontology/authorAgent> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#authorAgent> .
+<http://aegis.gastown.local/ontology/authorAgent> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#authorAgent> .
+<http://aegis.gastown.local/ontology/authoredByAgent> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent> .
+<http://aegis.gastown.local/ontology/authoredByAgent> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent> .
 <http://aegis.gastown.local/ontology/authorityOver> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#authorityOver> .
 <http://aegis.gastown.local/ontology/authorityOver> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#authorityOver> .
 <http://aegis.gastown.local/ontology/backoffFormula> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#backoffFormula> .
@@ -298,6 +302,8 @@
 <http://aegis.gastown.local/ontology/eventId> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#eventId> .
 <http://aegis.gastown.local/ontology/eventTypes> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#eventTypes> .
 <http://aegis.gastown.local/ontology/eventTypes> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#eventTypes> .
+<http://aegis.gastown.local/ontology/evidence> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#evidence> .
+<http://aegis.gastown.local/ontology/evidence> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#evidence> .
 <http://aegis.gastown.local/ontology/evidenceHash> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#evidenceHash> .
 <http://aegis.gastown.local/ontology/evidenceHash> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#evidenceHash> .
 <http://aegis.gastown.local/ontology/evidenceSource> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#evidenceSource> .
@@ -530,6 +536,8 @@
 <http://aegis.gastown.local/ontology/question> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#question> .
 <http://aegis.gastown.local/ontology/rationale> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#rationale> .
 <http://aegis.gastown.local/ontology/rationale> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#rationale> .
+<http://aegis.gastown.local/ontology/recordedAt> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#recordedAt> .
+<http://aegis.gastown.local/ontology/recordedAt> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#recordedAt> .
 <http://aegis.gastown.local/ontology/reference> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#reference> .
 <http://aegis.gastown.local/ontology/reference> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/core/ns#reference> .
 <http://aegis.gastown.local/ontology/references> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/core/ns#references> .
@@ -1092,6 +1100,14 @@
 <https://w3id.org/intigraph/camayoc/core/ns#attributedTo> <http://www.w3.org/2000/01/rdf-schema#comment> "The WorkItem this consumption was spent on. Optional and honest: unattributable consumption stays a session fact rather than being forced onto the nearest item. This edge is what turns cost into a property of WORK (Q16, Q18, Q21) instead of a property of a time-window." .
 <https://w3id.org/intigraph/camayoc/core/ns#attributedTo> <http://www.w3.org/2000/01/rdf-schema#label> "attributed to" .
 <https://w3id.org/intigraph/camayoc/core/ns#attributedTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/intigraph/quipu/ns#WorkItem> .
+<https://w3id.org/intigraph/camayoc/core/ns#authorAgent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://w3id.org/intigraph/camayoc/core/ns#authorAgent> <http://www.w3.org/2000/01/rdf-schema#comment> "The declared author agent named by a review gate. This attribution is evidence, not authorization." .
+<https://w3id.org/intigraph/camayoc/core/ns#authorAgent> <http://www.w3.org/2000/01/rdf-schema#label> "author agent" .
+<https://w3id.org/intigraph/camayoc/core/ns#authorAgent> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent> <http://www.w3.org/2000/01/rdf-schema#comment> "The declared agent that authored a reviewed entity. Readers must still establish unambiguous identity and verifier trust." .
+<https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent> <http://www.w3.org/2000/01/rdf-schema#label> "authored by agent" .
+<https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Resource> .
 <https://w3id.org/intigraph/camayoc/core/ns#authorityOver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/intigraph/camayoc/core/ns#authorityOver> <http://www.w3.org/2000/01/rdf-schema#comment> "A named graph this principal may write, or \"*\" for every graph. Repeatable. The effective authority of a call chain is the INTERSECTION of every link's, so adding a delegate can only narrow it and a sub-agent cannot use credentials broader than its caller's. A principal with no authorityOver holds NOTHING — an absent grant is not permission." .
 <https://w3id.org/intigraph/camayoc/core/ns#authorityOver> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/intigraph/quipu/ns#Principal> .
@@ -1261,6 +1277,10 @@
 <https://w3id.org/intigraph/camayoc/core/ns#eventTypes> <http://www.w3.org/2000/01/rdf-schema#comment> "Comma-separated event types selecting which feed events trigger a reaction evaluation." .
 <https://w3id.org/intigraph/camayoc/core/ns#eventTypes> <http://www.w3.org/2000/01/rdf-schema#label> "eventTypes" .
 <https://w3id.org/intigraph/camayoc/core/ns#eventTypes> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/intigraph/camayoc/core/ns#evidence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://w3id.org/intigraph/camayoc/core/ns#evidence> <http://www.w3.org/2000/01/rdf-schema#comment> "The evidence reference recorded with a gate, such as a review comment URL. It does not establish trust by itself." .
+<https://w3id.org/intigraph/camayoc/core/ns#evidence> <http://www.w3.org/2000/01/rdf-schema#label> "evidence" .
+<https://w3id.org/intigraph/camayoc/core/ns#evidence> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/intigraph/camayoc/core/ns#evidenceHash> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/intigraph/camayoc/core/ns#evidenceHash> <http://www.w3.org/2000/01/rdf-schema#comment> "A digest of exactly what was judged, binding an attestation to its content. Change what was checked and the hash changes, so the old verdict or approval no longer applies — this is the approve-then-sneak-in-changes defence, and Verdict, Decision and DecisionRequest all use the same one rather than three mechanisms." .
 <https://w3id.org/intigraph/camayoc/core/ns#evidenceHash> <http://www.w3.org/2000/01/rdf-schema#label> "evidence hash" .
@@ -1715,6 +1735,10 @@
 <https://w3id.org/intigraph/camayoc/core/ns#rationale> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <https://w3id.org/intigraph/camayoc/core/ns#rationale> <http://www.w3.org/2000/01/rdf-schema#label> "rationale" .
 <https://w3id.org/intigraph/camayoc/core/ns#rationale> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/intigraph/camayoc/core/ns#recordedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://w3id.org/intigraph/camayoc/core/ns#recordedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/intigraph/camayoc/core/ns#recordedAt> <http://www.w3.org/2000/01/rdf-schema#comment> "camayoc agent-memory field; see shapes/agent-memory.shapes.ttl." .
+<https://w3id.org/intigraph/camayoc/core/ns#recordedAt> <http://www.w3.org/2000/01/rdf-schema#label> "recordedAt" .
 <https://w3id.org/intigraph/camayoc/core/ns#reference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/intigraph/camayoc/core/ns#reference> <http://www.w3.org/2000/01/rdf-schema#comment> "A pointer to where an artifact actually lives — a path, a URL, a commit. Deliberately opaque: the graph records that an artifact is referenced somewhere resolvable without becoming a second copy of it." .
 <https://w3id.org/intigraph/camayoc/core/ns#reference> <http://www.w3.org/2000/01/rdf-schema#label> "reference" .

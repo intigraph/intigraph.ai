@@ -6,6 +6,17 @@ on:
 permissions:
   contents: read
 jobs:
+  identifiers:
+    name: Pinned identifier publication
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install rdflib==7.1.4
+      - run: python3 scripts/build-ids.py
+      - run: python3 scripts/test-ids.py
   playground:
     name: Playground host contract
     runs-on: ubuntu-latest
