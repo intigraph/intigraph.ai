@@ -8,6 +8,8 @@
 <http://aegis.gastown.local/ontology/ReleaseEvent> <http://www.w3.org/2002/07/owl#equivalentClass> <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEvent> .
 <http://aegis.gastown.local/ontology/ReleaseEvent> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEvent> .
 <http://aegis.gastown.local/ontology/ReleaseEventShape> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEventShape> .
+<http://aegis.gastown.local/ontology/aboutGitHubEntity> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity> .
+<http://aegis.gastown.local/ontology/aboutGitHubEntity> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity> .
 <http://aegis.gastown.local/ontology/artifactId> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/delivery/ns#artifactId> .
 <http://aegis.gastown.local/ontology/artifactId> <http://www.w3.org/2002/07/owl#sameAs> <https://w3id.org/intigraph/camayoc/delivery/ns#artifactId> .
 <http://aegis.gastown.local/ontology/attemptedArtifactId> <http://www.w3.org/2002/07/owl#equivalentProperty> <https://w3id.org/intigraph/camayoc/delivery/ns#attemptedArtifactId> .
@@ -97,6 +99,10 @@
 <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEventShape> <http://www.w3.org/ns/shacl#property> _:cb35311dd8b12d784fb8f49fb5b4b08550b8aa67c4df420ab838bbcae5f4af8796f .
 <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEventShape> <http://www.w3.org/ns/shacl#property> _:cb359bd7e4c7a602550ef7ea4468bfd7a68b4b73af8c1b954a471460074a10099b9 .
 <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEventShape> <http://www.w3.org/ns/shacl#targetClass> <https://w3id.org/intigraph/camayoc/delivery/ns#ReleaseEvent> .
+<https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "The entity an activity changed." .
+<https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity> <http://www.w3.org/2000/01/rdf-schema#label> "about GitHub entity" .
+<https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Resource> .
 <https://w3id.org/intigraph/camayoc/delivery/ns#artifactId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <https://w3id.org/intigraph/camayoc/delivery/ns#artifactId> <http://www.w3.org/2000/01/rdf-schema#comment> "Package URL (purl) of the artifact serving after this outcome. Required for succeeded and rolledback; on failed, present only when independently observed." .
 <https://w3id.org/intigraph/camayoc/delivery/ns#artifactId> <http://www.w3.org/2000/01/rdf-schema#label> "artifact id" .

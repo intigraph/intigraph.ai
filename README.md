@@ -14,3 +14,10 @@ the host accepts them only from that iframe at the expected origin.
 [Before/after browser demonstration](docs/playground-embed-demo.md).
 The `Playground` workflow checks the host URL, cross-origin sizing, invalid
 messages and the mobile layout. It adds no build step or runtime dependency.
+
+Run `python3 scripts/check-links.py` to check page targets and
+`python3 scripts/test-check-links.py` to test the checker offline.
+LinkedIn sometimes refuses automated checks. A direct HTTP 999 from
+`https://www.linkedin.com/in/scbrown3` prints a warning and leaves that
+profile unverified. All other failures, including HTTP 999 after a redirect
+or on any other URL, fail the check.

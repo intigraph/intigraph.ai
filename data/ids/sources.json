@@ -243,5 +243,26 @@
     "path": "namespaces/intigraph/stage-two.json",
     "sha256": "5a3007a3b28300d85decec78b8e3629c1f33d1b9ea07d97521bf48b3016a0d71",
     "bytes": 9155
+  },
+  {
+    "repository": "intigraph/camayoc",
+    "commit": "ebded4576b9e96f052bac06dbc9053326db11788",
+    "path": "ontology/gate-attribution.ttl",
+    "sha256": "d5cae173bf3cadd8b098662f277f7aa00dcd6cdd425fbd729e3c5319a5027f3a",
+    "bytes": 1447
+  },
+  {
+    "repository": "intigraph/camayoc",
+    "commit": "ebded4576b9e96f052bac06dbc9053326db11788",
+    "path": "ontology/github-attribution.ttl",
+    "sha256": "da78ec906207f032c04d5aade9466c2d6338efbfccd5d17faa8e4129af785a66",
+    "bytes": 493
+  },
+  {
+    "repository": "intigraph/camayoc",
+    "commit": "ebded4576b9e96f052bac06dbc9053326db11788",
+    "path": "namespaces/intigraph/gate-attribution.json",
+    "sha256": "e4436ccb4337f054377b72bf290e07baaff6c018fb045c23d8aa561ec93fbd49",
+    "bytes": 1104
   }
 ]

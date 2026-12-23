@@ -24,10 +24,12 @@
       "camayoc/shapes/aegis/aegis-rules.ttl",
       "camayoc/shapes/aegis/aegis-class-subsumption.rules.ttl",
       "camayoc/ontology/core.ttl",
-      "camayoc/shapes/observation-debt.shapes.ttl"
+      "camayoc/shapes/observation-debt.shapes.ttl",
+      "camayoc/ontology/gate-attribution.ttl"
     ],
     "camayoc/delivery/ns": [
-      "camayoc/shapes/delivery.shapes.ttl"
+      "camayoc/shapes/delivery.shapes.ttl",
+      "camayoc/ontology/github-attribution.ttl"
     ],
     "camayoc/code-entities/ns": [
       "camayoc/shapes/code-entities.ttl"
@@ -3680,6 +3682,17 @@
       ]
     },
     {
+      "old": "http://aegis.gastown.local/ontology/aboutGitHubEntity",
+      "new": "https://w3id.org/intigraph/camayoc/delivery/ns#aboutGitHubEntity",
+      "owner": "camayoc/delivery/ns",
+      "declared_in": [
+        "camayoc/delivery/ns"
+      ],
+      "referenced_in": [
+        "camayoc/delivery/ns"
+      ]
+    },
+    {
       "old": "http://aegis.gastown.local/ontology/aboutWorkItem",
       "new": "https://w3id.org/intigraph/camayoc/core/ns#aboutWorkItem",
       "owner": "camayoc/core/ns",
@@ -3991,6 +4004,28 @@
         "camayoc/code-entities/ns",
         "camayoc/core/ns",
         "quipu/ns"
+      ]
+    },
+    {
+      "old": "http://aegis.gastown.local/ontology/authorAgent",
+      "new": "https://w3id.org/intigraph/camayoc/core/ns#authorAgent",
+      "owner": "camayoc/core/ns",
+      "declared_in": [
+        "camayoc/core/ns"
+      ],
+      "referenced_in": [
+        "camayoc/core/ns"
+      ]
+    },
+    {
+      "old": "http://aegis.gastown.local/ontology/authoredByAgent",
+      "new": "https://w3id.org/intigraph/camayoc/core/ns#authoredByAgent",
+      "owner": "camayoc/core/ns",
+      "declared_in": [
+        "camayoc/core/ns"
+      ],
+      "referenced_in": [
+        "camayoc/core/ns"
       ]
     },
     {
@@ -4999,6 +5034,17 @@
       "referenced_in": [
         "camayoc/core/ns",
         "quipu/ns"
+      ]
+    },
+    {
+      "old": "http://aegis.gastown.local/ontology/evidence",
+      "new": "https://w3id.org/intigraph/camayoc/core/ns#evidence",
+      "owner": "camayoc/core/ns",
+      "declared_in": [
+        "camayoc/core/ns"
+      ],
+      "referenced_in": [
+        "camayoc/core/ns"
       ]
     },
     {
@@ -6700,6 +6746,17 @@
     {
       "old": "http://aegis.gastown.local/ontology/rationale",
       "new": "https://w3id.org/intigraph/camayoc/core/ns#rationale",
+      "owner": "camayoc/core/ns",
+      "declared_in": [
+        "camayoc/core/ns"
+      ],
+      "referenced_in": [
+        "camayoc/core/ns"
+      ]
+    },
+    {
+      "old": "http://aegis.gastown.local/ontology/recordedAt",
+      "new": "https://w3id.org/intigraph/camayoc/core/ns#recordedAt",
       "owner": "camayoc/core/ns",
       "declared_in": [
         "camayoc/core/ns"

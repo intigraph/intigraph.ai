@@ -12,7 +12,7 @@ def extend(data, spec, accepted, manifest):
     if publication.get('format') != 'released-publication-additions/v1':
         raise ValueError('Unknown publication additions format')
     additions = publication['additions']
-    if len(additions) != 12 or len({r['old'] for r in additions}) != 12:
+    if len(additions) != 17 or len({r['old'] for r in additions}) != 17:
         raise ValueError('Invalid reviewed addition inventory')
     old = {r['old']: r for r in accepted}
     pins = {r['repository'].split('/')[-1]+'/'+r['path']: r for r in manifest}
